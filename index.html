@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dandelion meadow</title>
+<meta name="description" content="An interactive 3D meadow. Plant dandelions and blow their seeds away, with a click or your breath.">
+<meta name="theme-color" content="#5c7a2a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cg%20stroke%3D%22%235c7a2a%22%20stroke-width%3D%222%22%3E%3Cpath%20d%3D%22M16%2014v17%22/%3E%3C/g%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2212%22%20r%3D%2210%22%20fill%3D%22%23e9eee2%22%20stroke%3D%22%23a9b59a%22/%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%2212%22%20r%3D%222.5%22%20fill%3D%22%237a6a4a%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&display=swap">
+<style>
+html,body{margin:0;height:100%;background:#5c7a2a;overflow:hidden}
+#m{position:fixed;inset:0}
+#m .dm-bar{padding:0 12px}
+.tags{position:fixed;left:16px;bottom:16px;display:flex;flex-wrap:wrap;gap:8px;pointer-events:none}
+.tags span{box-sizing:border-box;height:28px;padding:0 12px;display:inline-flex;align-items:center;border:1px solid #d1d5db;border-radius:5px;background:#fff;color:#374151;font:400 13px/1 'DM Sans',ui-sans-serif,system-ui,sans-serif;white-space:nowrap}
+</style>
+</head>
+<body>
+<div id="m"></div>
+<div class="tags"><span>Three.js</span><span>GLSL</span><span>Web Audio</span></div>
+<script src="three.min.js"></script>
+<script src="meadow.js"></script>
+</body>
+</html>
